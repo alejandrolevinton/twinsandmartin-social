@@ -9,3 +9,13 @@ https://raw.githubusercontent.com/alejandrolevinton/twinsandmartin-social/main/p
 - The website address is twinsandmartin.com.
 - The designs live on the "Twins & Martin Social Posts" canvas in Claude; images are rendered
   with `social-tools/render_post.py` in the website repository.
+
+## PSL Imaging
+
+`psl-imaging/` holds PSL Imaging's Instagram and LinkedIn post images, also scheduled through Buffer:
+
+- `psl-imaging/posts/YYYY-MM-DD-<topic>.jpg`: one 1080x1350 image per post, named by posting date.
+- `psl-imaging/assets/`: the PSL Imaging logo, real photos of the clinic (from its Google Business
+  Profile), and the Montserrat and Open Sans fonts (SIL Open Font License, see the OFL files).
+- `psl-imaging/tools/render_post.py`: renders artboards from the "PSL Imaging sample Instagram post"
+  canvas in Claude to JPEGs; `blobs.json` maps the canvas's pictures to the files in `assets/`.
